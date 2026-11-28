@@ -1,4 +1,4 @@
-# Melanoma-GATv2 (v1.2.0)
+# Melanoma-GATv2
 
 Official, end-to-end reproducible codebase for the manuscript:
 > **Integrative multi-omics analysis identifies an immunometabolic signature associated with melanoma survival**
