@@ -1,7 +1,7 @@
 # Melanoma-GATv2 (v1.2.0)
 
 Official, end-to-end reproducible codebase for the manuscript:
-> **Integrative multi-omics analysis identifies an immunometabolic signature associated with melanoma survival** (*npj Precision Oncology*).
+> **Integrative multi-omics analysis identifies an immunometabolic signature associated with melanoma survival**
 
 ## Highlights & Q1 Reproducibility Standards
 - **Automated + Manual Fallback Data Acquisition (`src/00_download_and_verify_data.py`):** Attempts automated download of public datasets from official mirrors (GEO, cBioPortal, ENA, 10x Genomics, DepMap). If any remote server is unreachable, rate-limited, or requires browser interaction, the script gracefully skips the failed download without crashing and prints exact manual placement instructions, plus verifies all required local files before execution.
